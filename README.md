@@ -148,7 +148,7 @@ These are projects that contain only one fetch script or program, focusing on a 
 - [backlight](https://github.com/baskerville/backlight) get and set backlight brightness (C)
 - [brightnessctl](https://github.com/Hummer12007/brightnessctl) get and set device brightness (C)
 - [ewmhstatus](https://github.com/baskerville/ewmhstatus) print current desktop name and window title (C)
-- [ferrisfetch](https://github.com/Kk376/ferrisfetch) system information fetch tool (Rust)
+- [ferrisfetch](https://github.com/kk376/ferrisfetch) system information fetch tool (Rust)
 - [light](https://github.com/haikarainen/light) get and set backlights (C)
 - [pavolmon](https://github.com/everard/pavolmon) PulseAudio volume monitoring (C)
 - [playerctl](https://github.com/altdesktop/playerctl) control media players and query current track info (C)
